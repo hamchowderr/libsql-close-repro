@@ -1,0 +1,15 @@
+{
+  "name": "libsql-close-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Database.close() leaves the file open after a prepared statement is used (libsql 0.5.29)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node repro.js",
+    "start:gc": "node --expose-gc repro.js"
+  },
+  "dependencies": {
+    "@libsql/client": "0.18.0",
+    "libsql": "0.5.29"
+  }
+}
